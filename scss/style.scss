@@ -1,0 +1,34 @@
+$primary-color: #0d6efd;
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.hero {
+    padding: 100px 0;
+    background: #f8f9fa;
+
+    img {
+        max-height: 500px;
+        object-fit: contain;
+    }
+}
+
+.carousel-img {
+    height: 500px;
+    object-fit:fill;
+}
+
+.feature-card {
+    transition: 0.3s ease;
+
+    &:hover {
+        transform: translateY(-8px);
+    }
+}
+
+.cta {
+    padding: 80px 0;
+    background: $primary-color;
+    color: white;
+}
